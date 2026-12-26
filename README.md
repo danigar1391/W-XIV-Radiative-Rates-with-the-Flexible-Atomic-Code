@@ -23,7 +23,7 @@ where $i_0$ denotes the ground state of W XIV, $E_k$ is the incident electron ki
 3. **Total cross-section outputs (FAC):**
    - `RR_GS_13__H_TotalCS`: total cross section vs. incident electron energy (with hydrogenic extrapolation).
    - `RR_GS_13_n-H_TotalCS`: total cross section vs. incident electron energy (without hydrogenic extrapolation).
-   - `RR_GS_13_TotalCS`: additional total cross-section table from the run.
+
 4. **Post-processing and plotting (Python):** `PlotRR_rates_GS_13+.py`
    - Reads the total cross-section tables and convolves them with a Maxwell-Boltzmann electron energy distribution.
    - Computes RR rate coefficients in $\text{cm}^3\text{ s}^{-1}$ for $T \in [10^3, 10^9]\text{ K}$.
