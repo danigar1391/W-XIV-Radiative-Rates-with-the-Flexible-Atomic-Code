@@ -29,9 +29,6 @@ where $i_0$ denotes the ground state of W XIV, $E_k$ is the incident electron ki
    - Computes RR rate coefficients in $\text{cm}^3\text{ s}^{-1}$ for $T \in [10^3, 10^9]\text{ K}$.
    - Produces `comparison_RR_H_vs_noH.png`, comparing the calculations with and without the hydrogenic approximation against two reference studies from the literature.
 
-## Usage
+## Project
 
-Make sure you have Python 3 installed along with the required scientific packages (e.g., `numpy`, `matplotlib`), then run:
-
-```bash
-python3 PlotRR_rates_GS_13+.py
+This work was carried out within the project Spectral Analysis and Radiative Data for Elemental Kilonovae Identification (SPARKLE), funding reference 2023.14470.PEX
